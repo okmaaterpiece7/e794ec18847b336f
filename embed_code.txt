@@ -1,0 +1,9 @@
+Video URL:
+https://okmaaterpiece7.github.io/player/?list=https://raw.githubusercontent.com/okmaaterpiece7/e794ec18847b336f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://okmaaterpiece7.github.io/player/?list=https://raw.githubusercontent.com/okmaaterpiece7/e794ec18847b336f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/1ee61a0bb6d6383900b7ae9ec6453ea6.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/a030d32ad015c4c47f6612da1a5c2295.ass
